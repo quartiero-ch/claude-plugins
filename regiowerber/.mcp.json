@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "regiowerber": {
+      "type": "http",
+      "url": "https://mcp.regiowerber.ch/mcp"
+    }
+  }
+}

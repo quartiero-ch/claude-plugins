@@ -1,0 +1,22 @@
+{
+  "name": "quartiero-plugins",
+  "description": "Plugins for the Quartiero screens in Swiss stairwells and for regiowerber, the advertising marketplace on them.",
+  "owner": {
+    "name": "Quartiero GmbH",
+    "url": "https://www.quartiero.ch"
+  },
+  "plugins": [
+    {
+      "name": "quartiero",
+      "source": "./quartiero",
+      "description": "Write notices for the stairwell screens of your buildings, keep the playlists tidy and every language complete.",
+      "category": "productivity"
+    },
+    {
+      "name": "regiowerber",
+      "source": "./regiowerber",
+      "description": "Design ads for local screens, plan a campaign with day prices and reach, and look up a screen by its short code.",
+      "category": "productivity"
+    }
+  ]
+}

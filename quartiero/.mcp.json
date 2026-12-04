@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quartiero": {
+      "type": "http",
+      "url": "https://mcp.quartiero.ch/mcp"
+    }
+  }
+}

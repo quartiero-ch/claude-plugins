@@ -1,0 +1,20 @@
+{
+  "name": "quartiero",
+  "displayName": "Quartiero",
+  "description": "Write notices for the Quartiero screens in your stairwells, preview them on the real screen, put them into the right playlist and keep every language complete. For property managers with a Quartiero account.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Quartiero GmbH",
+    "url": "https://www.quartiero.ch"
+  },
+  "homepage": "https://www.quartiero.ch",
+  "privacyPolicyUrl": "https://www.quartiero.ch/privacy",
+  "repository": "https://github.com/quartiero-ch/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "property management",
+    "digital notice board",
+    "signage",
+    "switzerland"
+  ]
+}

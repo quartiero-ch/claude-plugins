@@ -1,0 +1,20 @@
+{
+  "name": "regiowerber",
+  "displayName": "regiowerber",
+  "description": "Design ads for local screens in Swiss stairwells and shops, check how they fit, submit them for approval and plan a campaign with day prices and reach. For advertisers with a regiowerber account.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Quartiero GmbH",
+    "url": "https://www.regiowerber.ch"
+  },
+  "homepage": "https://www.regiowerber.ch",
+  "privacyPolicyUrl": "https://www.regiowerber.ch/privacy",
+  "repository": "https://github.com/quartiero-ch/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "advertising",
+    "local advertising",
+    "signage",
+    "switzerland"
+  ]
+}
