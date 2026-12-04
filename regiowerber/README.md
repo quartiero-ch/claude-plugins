@@ -22,9 +22,28 @@ In Claude Code:
 
 In claude.ai, add it under Customize > Plugins once it is listed in the directory. On first use Claude asks you to sign in.
 
+## Without the plugin: the plain connectors
+
+The plugin adds skills on top of the connector. The same server also works on its own, without
+the skills:
+
+- **claude.ai and Claude Desktop** (then also on mobile): Customize > Connectors > Add custom connector, URL
+  `https://mcp.regiowerber.ch/mcp`, then Connect and sign in with your regiowerber account.
+- **Claude Code:** `claude mcp add --transport http regiowerber https://mcp.regiowerber.ch/mcp`, then `/mcp` to
+  sign in.
+- **Other assistants** that support remote MCP servers with OAuth: the same URL.
+
+Which organisations a connection reaches is set in the regiowerber portal under „KI-Verbindungen“ on
+your profile page; with one advertiser organisation where you are owner or administrator it is enabled at the
+first call. There you can also disconnect it. Step by step: https://www.regiowerber.ch/help/guides/ki-assistent-verbinden
+
+**Without an account** the public connector `https://mcp-public.regiowerber.ch/mcp` answers general
+questions (prices, terms, a preview of a screen) with no sign-in: add it the same way and choose no
+authentication. Guide: https://www.regiowerber.ch/help/guides/ki-assistent-ohne-konto
+
 ## Requirements
 
-A regiowerber account. Without an account, use the public connector `https://mcp-public.regiowerber.ch/mcp` for locations, prices and legal texts.
+A regiowerber account with the role owner or administrator in an advertiser organisation; registering is free.
 
 ## Support
 

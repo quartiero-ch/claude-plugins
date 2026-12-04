@@ -16,9 +16,16 @@ Each plugin bundles the signed-in MCP server of its brand with skills for the ty
 
 On first use Claude asks you to sign in with your Quartiero or regiowerber account (OAuth). The plugins see only the organisations your account belongs to.
 
-## Without an account
+## Connectors without the plugins
 
-To read prices, locations and legal texts without an account, add the public connector of the brand instead: `https://mcp-public.quartiero.ch/mcp` or `https://mcp-public.regiowerber.ch/mcp`.
+Each plugin's server works on its own as a connector, without the skills, in claude.ai, Claude Desktop, Claude Code and other assistants that support remote MCP servers:
+
+| | Signed in (your account) | Public (no account, read only) |
+|---|---|---|
+| Quartiero | `https://mcp.quartiero.ch/mcp` | `https://mcp-public.quartiero.ch/mcp` |
+| regiowerber | `https://mcp.regiowerber.ch/mcp` | `https://mcp-public.regiowerber.ch/mcp` |
+
+How to add them is in each plugin's README and in the guides on www.quartiero.ch and www.regiowerber.ch.
 
 ## Licence
 

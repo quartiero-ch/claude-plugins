@@ -23,9 +23,28 @@ In Claude Code:
 
 In claude.ai, add it under Customize > Plugins once it is listed in the directory. On first use Claude asks you to sign in.
 
+## Without the plugin: the plain connectors
+
+The plugin adds skills on top of the connector. The same server also works on its own, without
+the skills:
+
+- **claude.ai and Claude Desktop** (then also on mobile): Customize > Connectors > Add custom connector, URL
+  `https://mcp.quartiero.ch/mcp`, then Connect and sign in with your Quartiero account.
+- **Claude Code:** `claude mcp add --transport http quartiero https://mcp.quartiero.ch/mcp`, then `/mcp` to
+  sign in.
+- **Other assistants** that support remote MCP servers with OAuth: the same URL.
+
+Which organisations a connection reaches is set in the Quartiero portal under „KI-Verbindungen“ on
+your profile page; with one property management where you are owner or administrator it is enabled at the
+first call. There you can also disconnect it. Step by step: https://www.quartiero.ch/help/guides/ki-assistent-verbinden
+
+**Without an account** the public connector `https://mcp-public.quartiero.ch/mcp` answers general
+questions (prices, terms, a preview of a screen) with no sign-in: add it the same way and choose no
+authentication. Guide: https://www.quartiero.ch/help/guides/ki-assistent-ohne-konto
+
 ## Requirements
 
-A Quartiero account with access to at least one organisation. Without an account, use the public connector `https://mcp-public.quartiero.ch/mcp` for prices and legal texts.
+A Quartiero account with the role owner or administrator in at least one property management.
 
 ## Support
 
